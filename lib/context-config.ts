@@ -1,0 +1,21 @@
+export const cityContextConfig = {
+  defaultCity: "Stuttgart",
+  offerSearchRadiusMeters: 1800,
+  offerLimit: 12,
+  localPulseRadiusMeters: 2200,
+  localPulseLimit: 8,
+  refreshIntervalMs: 300_000,
+  targetCategories: ["Cafes", "Restaurants", "Bakeries", "Markets", "Deli", "Books"],
+  eventAmenityTags: [
+    "theatre",
+    "cinema",
+    "arts_centre",
+    "marketplace",
+    "community_centre",
+    "library",
+    "biergarten",
+    "pub",
+  ],
+  eventTourismTags: ["museum", "gallery", "attraction", "viewpoint"],
+  eventLeisureTags: ["park", "sports_centre", "stadium", "fitness_centre"],
+} as const;
