@@ -3,6 +3,7 @@
 AI-powered city wallet that detects the most relevant local offer for a user in real time, generates it dynamically, and makes it redeemable through a simulated checkout.
 
 Built for the DSV Gruppe Generative City-Wallet challenge at Hack Broadway.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/0aa35729-8746-442e-885f-dc85655dae77" />
 
 ## What It Does
 
